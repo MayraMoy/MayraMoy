@@ -8,8 +8,6 @@
 
 </div>
 
----
-
 # 👩‍💻 Sobre mí
 
 Me apasiona desarrollar soluciones que aporten valor y resolver problemas mediante software.
@@ -23,8 +21,6 @@ Actualmente estoy fortaleciendo mis conocimientos en:
 - 🔐 Spring Security & JWT
 - 🗄 Modelado de Bases de Datos
 - 🚀 Desarrollo Full Stack
-
----
 
 # 🚀 Tecnologías
 
@@ -52,50 +48,6 @@ Actualmente estoy fortaleciendo mis conocimientos en:
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
 
----
-
-## 🚀 Proyectos Destacados
-
-<table>
-<tr>
-
-<td width="50%">
-
-### 🏫 Sistema de Gestión de Información Institucional
-
-<img width="90%" alt="ModeloEntidad-Relacion drawio (6)" src="https://github.com/user-attachments/assets/e7935390-5183-4402-93b7-b89c92a105a3" />
-
-Proyecto desarrollado en equipo.
-
-**Mi participación**
-- Módulo de Noticias
-- CRUD
-- Archivos
-- Imágenes
-- DTOs
-- Spring Boot
-
-</td>
-
-<td width="50%">
-
-### ⏱ Sistema de Gestión de Horas Técnicas
-
-<img width="100%" alt="Captura de pantalla 2026-07-13 193339" src="https://github.com/user-attachments/assets/8fd7209a-7163-4a6f-aea2-c9dc4665fc54" />
-
-Sistema para registrar horas de estudiantes.
-
-- Roles
-- Validación
-- Reportes
-- MySQL
-- Spring Boot
-
-</td>
-
-</tr>
-</table>
-
 # 📈 GitHub Stats
 
 <div align="center">
@@ -108,16 +60,12 @@ Sistema para registrar horas de estudiantes.
 
 </div>
 
----
-
 # 🌱 Actualmente aprendiendo
 
 - Spring Security
 - JWT
 - Testing
 - Clean Architecture
-
----
 
 # 📫 Contacto
 
@@ -136,8 +84,6 @@ Sistema para registrar horas de estudiantes.
 </a>
 
 </div>
-
----
 
 <div align="center">
 
