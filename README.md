@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="2000" height="600" alt="Portada Linkedin oficina foto blanco (9)" src="https://github.com/user-attachments/assets/fbf9a25c-121d-4637-ade5-4a8f8184b911" />
+<img width="2000" height="600" alt="Portada Linkedin (1)" src="https://github.com/user-attachments/assets/9d08da5c-5e1a-4f4e-9b1e-ec294687b2de" />
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visitar-2563EB?style=for-the-badge)](https://portafolio-jade-delta.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mayra_Yazmin_Moyano-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([TU_LINKEDIN](https://www.linkedin.com/in/mayra-yazmin-moyano/))
@@ -10,17 +10,23 @@
 
 # 👩‍💻 Sobre mí
 
-Me apasiona desarrollar soluciones que aporten valor y resolver problemas mediante software.
+Soy **Técnica Superior en Desarrollo de Software** y **Programadora Profesional**. Me especializo en el diseño y desarrollo de aplicaciones web Full Stack, desde el análisis de requerimientos y la definición de arquitectura hasta la implementación de soluciones.
 
-Actualmente participo en proyectos académicos y personales donde trabajo tanto en el **backend** como en el **frontend**, disfrutando especialmente del diseño de APIs, la organización del código y la arquitectura de aplicaciones.
+Me interesa comprender los problemas antes de programar, evaluar alternativas y tomar decisiones técnicas considerando las necesidades y los recursos de cada proyecto.
 
-Actualmente estoy fortaleciendo mis conocimientos en:
+Tengo experiencia trabajando con:
 
-- ☕ Java & Spring Boot
-- 🏗 Arquitectura de Software
-- 🔐 Spring Security & JWT
-- 🗄 Modelado de Bases de Datos
-- 🚀 Desarrollo Full Stack
+🚀 **Desarrollo Full Stack:** React, TypeScript, Java, Spring Boot, Node.js y Express.
+
+🏗 **Arquitectura de software:** diseño de estructuras, separación de responsabilidades y desarrollo de APIs REST.
+
+🔐 **Seguridad:** Spring Security, JWT, autorización por roles, validación de datos y protección de aplicaciones.
+
+🎨 **UI/UX:** diseño de flujos de trabajo, interfaces y optimización de la experiencia de usuario.
+
+🧪 **Calidad de software:** testing y desarrollo guiado por pruebas (TDD).
+
+También disfruto del trabajo colaborativo, la coordinación de equipos y la documentación de soluciones técnicas.
 
 # 🚀 Tecnologías
 
@@ -48,25 +54,6 @@ Actualmente estoy fortaleciendo mis conocimientos en:
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
 
-# 📈 GitHub Stats
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
-# 🌱 Actualmente aprendiendo
-
-- Spring Security
-- JWT
-- Testing
-- Clean Architecture
-
 # 📫 Contacto
 
 <div align="center">
@@ -88,7 +75,5 @@ Actualmente estoy fortaleciendo mis conocimientos en:
 <div align="center">
 
 ### ✨ *"Cada proyecto es una oportunidad para aprender, mejorar y construir soluciones que generen impacto."*
-
-<img width="2000" height="600" alt="Portada Linkedin oficina foto blanco (15)" src="https://github.com/user-attachments/assets/0ecf53d8-5490-4704-bcd3-c6d3b9fa97e8" />
 
 </div>
