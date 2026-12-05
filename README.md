@@ -2,7 +2,7 @@
 
 <img width="2000" height="600" alt="Portada Linkedin (1)" src="https://github.com/user-attachments/assets/9d08da5c-5e1a-4f4e-9b1e-ec294687b2de" />
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visitar-2563EB?style=for-the-badge)](https://portafolio-jade-delta.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visitar-2563EB?style=for-the-badge)](https://portafolio-beta-livid.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mayra_Yazmin_Moyano-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([TU_LINKEDIN](https://www.linkedin.com/in/mayra-yazmin-moyano/))
 [![Email](https://img.shields.io/badge/Email-Contactarme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayrayazminmoyano@gmail.com)
 
@@ -58,7 +58,7 @@ También disfruto del trabajo colaborativo, la coordinación de equipos y la doc
 
 <div align="center">
 
-<a href="https://portafolio-jade-delta.vercel.app/">
+<a href="https://portafolio-beta-livid.vercel.app/">
 <img src="https://img.shields.io/badge/🌐_Portfolio-2563EB?style=for-the-badge">
 </a>
 
